@@ -84,6 +84,8 @@
 - Used Power Query for data cleaning and transformation.
 - Designed interactive filters and KPI visualizations to support business decision-making.
 - Created a consistent visual identity for the laboratory dashboard.
+
+🔗 [View Project](https://github.com/halahossam22/MedLab-Analysis-Project.git)
 ---
 
 ## 💼 Experience
