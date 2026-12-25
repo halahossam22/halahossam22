@@ -86,6 +86,7 @@
 - Created a consistent visual identity for the laboratory dashboard.
 
 🔗 [View Project](https://github.com/halahossam22/MedLab-Analysis-Project.git)
+
 ---
 
 ## 💼 Experience
